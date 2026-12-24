@@ -23,7 +23,11 @@ Torment Turn  Ruby Ring   Rare    53          24/28/0    -      Ring-Amulet
 ...
 ```
 
+**New to terminals? Read the [step-by-step guide](docs/GUIDE.md).** It covers installing on Windows, Mac and Linux, making your tabs public, and what every column means.
+
 ## Install
+
+Download the zip or tar.gz for your system from [Releases](https://github.com/shubhamkokul/exile-kit/releases/latest), unpack it, and run `exile` from a terminal in that folder. The [guide](docs/GUIDE.md#2-install) walks through it, including the Windows and macOS security prompts.
 
 With Go 1.24 or newer:
 
@@ -31,13 +35,11 @@ With Go 1.24 or newer:
 go install github.com/shubhamkokul/exile-kit/cmd/exile@latest
 ```
 
-Prebuilt downloads for Windows, macOS and Linux are planned (see the [roadmap](docs/ROADMAP.md)).
-
 ## Quick start
 
 ```
 exile leagues                                              # find your league's exact name
-exile config -account 'YourName#1234' -league 'Standard'   # your account name with the #number
+exile config -account "YourName#1234" -league "Standard"   # your account name with the #number
 exile pull                                                 # takes a few minutes; saved locally
 exile summary
 ```

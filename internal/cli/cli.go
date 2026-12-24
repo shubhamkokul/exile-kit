@@ -63,7 +63,7 @@ func (a *App) tradeClient() *trade.Client {
 // needAccount checks that account and league are known.
 func (a *App) needAccount() error {
 	if a.Account == "" {
-		return errors.New("no account set: run  exile config -account 'Name#1234'  (your account name with the #number, as shown on pathofexile.com)")
+		return errors.New("no account set: run  exile config -account \"Name#1234\"  (your account name with the #number, as shown on pathofexile.com)")
 	}
 	if a.League == "" {
 		return errors.New("no league set: run  exile leagues  then  exile config -league 'League Name'")
@@ -158,7 +158,7 @@ func usage(w io.Writer) {
 		}
 	}
 	fmt.Fprintln(w)
-	fmt.Fprintln(w, "First time:  exile config -account 'Name#1234' -league 'Standard'  then  exile pull")
+	fmt.Fprintln(w, "First time:  exile config -account \"Name#1234\" -league \"Standard\"  then  exile pull")
 	fmt.Fprintln(w, "Only items in PUBLIC stash tabs are visible. exile-kit isn't affiliated with or endorsed by Grinding Gear Games.")
 }
 

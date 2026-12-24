@@ -58,7 +58,7 @@ func dataDir() (string, error) {
 	return filepath.Join(d, "exile-kit"), nil
 }
 
-// slug makes a name safe for a folder: "castielrdx#1444" -> "castielrdx-1444".
+// slug makes a name safe for a folder: "Exile#1234" -> "exile-1234".
 func slug(s string) string {
 	s = strings.ToLower(strings.TrimSpace(s))
 	var b strings.Builder

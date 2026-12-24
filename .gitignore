@@ -1,3 +1,4 @@
 /exile
 /dist/
 *.json.tmp
+build/

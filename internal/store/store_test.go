@@ -35,7 +35,7 @@ func TestSlug(t *testing.T) {
 	if got := slug("Conquerors of Wraeclast"); got != "conquerors-of-wraeclast" {
 		t.Errorf("got %q", got)
 	}
-	if got := slug("castielrdx#1444"); got != "castielrdx-1444" {
+	if got := slug("Exile#1234"); got != "exile-1234" {
 		t.Errorf("got %q", got)
 	}
 }
